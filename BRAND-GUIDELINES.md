@@ -6,7 +6,7 @@
 
 There are none here yet. This repository holds no logo, no photograph and no artwork of Rhebe's, so there is nothing to guide the use of.
 
-If she ever brings a name, a logo or a picture, this page will say how it may be used, in her words.
+If Rhebe ever brings a name, a logo or a picture, this page will say how it may be used, in Rhebe's own words.
 
 ## <img src="assets/icons/circle-check.svg" width="20" height="20" alt=""> What is true today
 
@@ -17,8 +17,8 @@ If she ever brings a name, a logo or a picture, this page will say how it may be
 ## <img src="assets/icons/triangle-alert.svg" width="20" height="20" alt=""> Please don't
 
 - Treat a placeholder banner as a logo, or make one in its place.
-- Add a picture, a name or a phrase here for her. What goes on these shelves is hers to bring.
-- Suggest that this home speaks for her. It does not, yet.
+- Add a picture, a name or a phrase here for Rhebe. What goes on these shelves is Rhebe's to bring.
+- Suggest that this home speaks for Rhebe. It does not, yet.
 
 ## Questions
 

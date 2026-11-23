@@ -5,9 +5,9 @@
 
 # RhebekahStar: brand-assets
 
-*Three empty shelves, kept for a logo, photographs and artwork that are hers to bring, or not.*
+*Three empty shelves, kept for a logo, photographs and artwork that are Rhebe's to bring, or not.*
 
-![Holds](https://img.shields.io/badge/Holds-nothing_of_hers_yet-c026d3?style=flat-square)
+![Holds](https://img.shields.io/badge/Holds-nothing_yet-c026d3?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-kept_ready-701a75?style=flat-square)
 ![Changed](https://img.shields.io/badge/Changed-2026--11--23-a21caf?style=flat-square)
 ![For](https://img.shields.io/badge/For-Rhebe-64748b?style=flat-square)
@@ -22,7 +22,7 @@
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
 1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** A place being kept. It holds no logo, no photograph and no artwork of Rhebe's. The shelves are empty on purpose.
-2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Rhebe. It asks nothing of her.
+2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Rhebe. It asks for nothing.
 3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The first step is a conversation, and it has not happened yet.
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What's here
@@ -42,11 +42,11 @@ brand-assets/
 └── assets/                ← this page's own banner and icons
 ```
 
-The only pictures here are two banners the lab's script drew and the icons on these pages. None of them is hers, and none is a logo.
+The only pictures here are two banners the lab's script drew and the icons on these pages. None of them is Rhebe's, and none is a logo.
 
-## <img src="assets/icons/heart.svg" width="24" height="24" alt=""> What arrives will be hers
+## <img src="assets/icons/heart.svg" width="24" height="24" alt=""> What arrives will be Rhebe's
 
-Anything Rhebe ever places here is hers alone. It sits outside this repository's licences, and nobody may reuse it without her word ([`LICENSE`](LICENSE)). When a file arrives, [`PROVENANCE.md`](PROVENANCE.md) lists it with where it came from and when. A helper never decides what is shown in public: a person does, in [`PUBLIC-LANE-MEDIA.txt`](PUBLIC-LANE-MEDIA.txt).
+Anything Rhebe ever places here is Rhebe's alone. It sits outside this repository's licences, and nobody may reuse it without Rhebe's word ([`LICENSE`](LICENSE)). When a file arrives, [`PROVENANCE.md`](PROVENANCE.md) lists it with where it came from and when. A helper never decides what is shown in public: a person does, in [`PUBLIC-LANE-MEDIA.txt`](PUBLIC-LANE-MEDIA.txt).
 
 ## <img src="assets/icons/shapes.svg" width="24" height="24" alt=""> The colour on these pages
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
   <title id="t">brand-assets</title>
-  <desc id="d">Three empty shelves, kept for what is hers to bring. The picture: a 3-sided figure draws itself and its corners arrive one by one. With reduced motion, the finished picture shows at once.</desc>
+  <desc id="d">Three empty shelves, Rhebe's to fill, or not. The picture: a 3-sided figure draws itself and its corners arrive one by one. With reduced motion, the finished picture shows at once.</desc>
   <style>
     /* Motion only for readers who have not asked for less. Outside this block everything is in its finished state. */
     @media (prefers-reduced-motion: no-preference) {
@@ -35,6 +35,6 @@
     <circle class="halo" cx="962.7" cy="125.0" r="12" fill="none" stroke="#e091eb" stroke-width="2"/>
     <circle class="breathe" cx="962.7" cy="125.0" r="10" fill="#c026d3"/>
     <rect x="0.0" y="248" width="300.5" height="12" fill="#701a75"/><rect x="300.0" y="248" width="300.5" height="12" fill="#a21caf"/><rect x="600.0" y="248" width="300.5" height="12" fill="#c026d3"/><rect x="900.0" y="248" width="300.5" height="12" fill="#fae8ff"/>
-    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="72.0" fill="#ce56dd" font-size="15" font-weight="700" letter-spacing=".6">RhebekahStar</text><text x="56" y="137.6" fill="#fae8ff" font-size="60" font-weight="700" letter-spacing="-.5">brand-assets</text><text x="56" y="181.4" fill="#decae4" font-size="23">Three empty shelves, kept for what is hers to bring.</text></g>
+    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="72.0" fill="#ce56dd" font-size="15" font-weight="700" letter-spacing=".6">RhebekahStar</text><text x="56" y="137.6" fill="#fae8ff" font-size="60" font-weight="700" letter-spacing="-.5">brand-assets</text><text x="56" y="181.4" fill="#decae4" font-size="23">Three empty shelves, Rhebe's to fill, or not.</text></g>
   </g>
 </svg>
