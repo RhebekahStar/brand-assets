@@ -7,4 +7,5 @@
 # it reads: what is being published does not get to vouch for itself.
 #
 # No folder is listed, and no header is written: nobody has approved one, and a helper never decides one.
-# logo/, photos/ and art/ are empty. What is here and where each file came from: PROVENANCE.md.
+# photos/ holds no picture. logo/ and art/ hold drawings a helper made as an offer (SVG, on 2026-11-29), and banner/
+# holds two banners the lab's script drew. What is here and where each file came from: PROVENANCE.md.
