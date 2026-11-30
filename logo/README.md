@@ -1,0 +1,31 @@
+# <img src="../assets/icons/sparkles.svg" width="28" height="28" alt=""> logo/
+
+*A sign, if Rhebe ever wants one. Today: one offer, drawn by a helper.*
+
+> **A draft.** Nothing here is Rhebe's logo. It becomes one only if Rhebe says yes.
+
+## The offer: a fermata
+
+<img src="fermata.svg" width="240" alt="A fermata on ink: a starlight arc over one amber dot."> <img src="fermata-daybreak.svg" width="240" alt="A fermata on paper: an ink arc over one rose dot.">
+
+A **fermata** is a sign from written music. It is one arc over one dot, and it means *hold*: the note or the
+silence under it is held for longer than written. It is offered as the sign for the site because a session is a
+space that is held. It also reads as the sky over one star.
+
+| File | What it is |
+|---|---|
+| [`fermata.svg`](fermata.svg) | the sign in the Night scheme: a starlight arc, an amber dot, on ink |
+| [`fermata-daybreak.svg`](fermata-daybreak.svg) | the sign in the Daybreak scheme: an ink arc, a rose dot, on paper |
+
+Both are small original drawings: two shapes, made by a helper on 29 November 2026. Nobody owns the fermata
+itself. It belongs to written music. [`../PROVENANCE.md`](../PROVENANCE.md) has a row for each file.
+
+## What would go here, and how
+
+- **Rhebe says yes to the fermata.** It stays, and [`../BRAND-GUIDELINES.md`](../BRAND-GUIDELINES.md) says so in Rhebe's words.
+- **Rhebe would like it changed.** One message to Christopher with what to change: thicker, rounder, another colour.
+- **Rhebe has a sign already, or would like another.** It goes here in its place. The fermata files stay in the
+  record, marked as an offer that was not taken.
+- **Rhebe would like no sign.** That is a complete answer. The site works without one.
+
+<sub>Icons: Lucide (ISC).</sub>
