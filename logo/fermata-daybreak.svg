@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="t d">
+  <title id="t">A fermata, offered as a sign for Rhebe: Daybreak</title>
+  <desc id="d">The musical sign for hold: one arc over one dot. The arc is ink and the dot is dawn rose, on paper. An offer drawn by a helper, and a draft until Rhebe says yes.</desc>
+  <rect width="480" height="320" fill="#f4eee3"/>
+  <g transform="translate(120 78) scale(1)"><path d="M 24 126 A 96 96 0 0 1 216 126 A 96 80 0 0 0 24 126 Z" fill="#1a1c24"/><circle cx="120" cy="108" r="13" fill="#e9a48f"/></g>
+</svg>
