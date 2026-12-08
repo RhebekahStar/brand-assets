@@ -36,6 +36,7 @@ brand-assets/
 ├── PROVENANCE.md          ← each file, where it came from and when
 ├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: none yet
 ├── logo/                  ← an offered sign: a fermata, in two schemes
+│   └── clear/             ← the same with no ground: a placeholder for the foot of printed pages
 ├── photos/                ← no picture; what to send and how
 ├── art/                   ← one sheet showing the offered colours and type
 ├── banner/                ← two banners the lab drew: the placeholder, and one in the Night look

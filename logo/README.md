@@ -16,9 +16,18 @@ space that is held. It also reads as the sky over one star.
 |---|---|
 | [`fermata.svg`](fermata.svg) | the sign in the Night scheme: a starlight arc, an amber dot, on ink |
 | [`fermata-daybreak.svg`](fermata-daybreak.svg) | the sign in the Daybreak scheme: an ink arc, a rose dot, on paper |
+| [`clear/fermata-clear-night.svg`](clear/fermata-clear-night.svg) | **a placeholder:** the Night fermata with no ground, for dark pages. PNGs beside it at 1024, 256 and 64 px |
+| [`clear/fermata-clear-daybreak.svg`](clear/fermata-clear-daybreak.svg) | **a placeholder:** the Daybreak fermata with no ground, for light pages and the foot of a printed page. PNGs beside it at 1024, 256 and 64 px |
 
 Both are small original drawings: two shapes, made by a helper on 29 November 2026. Nobody owns the fermata
 itself. It belongs to written music. [`../PROVENANCE.md`](../PROVENANCE.md) has a row for each file.
+
+## The placeholder with no ground (8 December 2026)
+
+The pages this home prints carry a small sign at their foot, so a reader knows whose page it is. Rhebe has no sign
+yet, so a helper took the fermata above, took its ground away, and put it there **as a placeholder**. Nothing new was
+drawn: the shapes and colours are the offer's own. It claims nothing. If Rhebe says no to the fermata, or chooses
+another sign, the placeholder goes with it, and the pages print with Rhebe's choice or with no sign at all.
 
 ## What would go here, and how
 
