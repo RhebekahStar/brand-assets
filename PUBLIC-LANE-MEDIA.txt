@@ -6,6 +6,11 @@
 # (my-template/scripts/scan-public-lane.sh, run with --media on this file) never looks for this list inside the folder
 # it reads: what is being published does not get to vouch for itself.
 #
-# No folder is listed, and no header is written: nobody has approved one, and a helper never decides one.
+# One folder is listed: logo/clear. Christopher approved it in his own words on Dec 8 to 11, 2026 ("Go ahead and
+# prepare the line to approve brand-assets logos/clear"); a helper wrote the line down. A helper never decides one.
 # photos/ holds no picture. logo/ and art/ hold drawings a helper made as an offer (SVG, on 2026-11-29), and banner/
-# holds two banners the lab's script drew. What is here and where each file came from: PROVENANCE.md.
+# holds two banners the lab's script drew. logo/clear/ holds that offer's sign with no ground, as SVG and PNG
+# (2026-12-08): a placeholder. What is here and where each file came from: PROVENANCE.md.
+
+approved by Christopher Wilson | 2026-12-11
+logo/clear
